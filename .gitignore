@@ -1,0 +1,5 @@
+# Made in discord.gg/codeshare · astra-dev.com.tr
+/target/
+Cargo.lock
+**/*.rs.bk
+.env
